@@ -1,0 +1,5 @@
+name: data_visualization
+title: 數據視覺化 Data Visualization
+description: 揀啱圖表類型同製作清晰數據圖，適用於研究分析、公共資訊數據呈現、報告同儀表板。
+category: Data
+include_in_prompt: true
